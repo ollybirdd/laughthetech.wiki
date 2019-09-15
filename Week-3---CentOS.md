@@ -17,6 +17,8 @@ Adding users:
 1. useradd [username]
 2. passwd [username] >>>> this will come up with a little dialog asking for the new password
 3. usermod [username] >>>> change user permissions; -G will modify group
+
+
 Things to do: 
 make that list of commands
 research the vi editor and how to use it properly
