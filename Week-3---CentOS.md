@@ -20,7 +20,7 @@ Adding users:
 
 
 Things to do: 
-make that list of commands
-research the vi editor and how to use it properly
-find some more of the silly little console commands that make pictures!! (like sl)
-sudo v. su
+* make that list of commands
+* research the vi editor and how to use it properly
+* find some more of the silly little console commands that make pictures!! (like sl)
+* sudo v. su
